@@ -1,0 +1,42 @@
+
+# Private credentials
+secrets.h
+
+# Arduino IDE
+.vscode/
+.idea/
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# Arduino build files
+build/
+out/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+
+# Compiled firmware
+*.ino.elf
+*.ino.hex
+
+# ESP32 and upload artifacts
+*.bin
+*.elf
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.orig
+*.rej
